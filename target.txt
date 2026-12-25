@@ -1,3 +1,0 @@
-# format: @username jumlah reason
-@target_satu 10 spam
-@target_dua 5 fake

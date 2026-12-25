@@ -1,7 +1,0 @@
-node_modules/
-.env
-users.json
-targets.txt
-.banner.cache
-*.log
-*.session

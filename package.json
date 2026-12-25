@@ -1,0 +1,15 @@
+{
+  "name": "tg-termux-report",
+  "version": "1.0.0",
+  "description": "Telegram report CLI pakai StringSession di Termux",
+  "main": "lapor.js",
+  "scripts": {
+    "session": "node gen_session.js",
+    "start": "node lapor.js"
+  },
+  "dependencies": {
+    "dotenv": "16.4.5",
+    "jimp": "0.22.12",
+    "telegram": "2.19.2"
+  }
+}
